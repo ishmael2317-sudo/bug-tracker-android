@@ -30,9 +30,10 @@ class MainActivity : AppCompatActivity() {
             adapter = this@MainActivity.adapter
         }
 
-        // When the user clicks "+ New Issue", we will open the form (we'll build this next)
+        // When the user clicks "+ New Issue", open the form screen
         findViewById<android.widget.Button>(R.id.btnNewIssue).setOnClickListener {
-            // TODO: Open form screen
+            val intent = android.content.Intent(this, IssueFormActivity::class.java)
+            startActivity(intent)
         }
 
         // Watch the database for live changes and update the list!
